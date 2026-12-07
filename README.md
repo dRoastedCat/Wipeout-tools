@@ -1,7 +1,7 @@
 # WipEout VEX Track Tools — Blender Add-on
 
 A Blender add-on to import, visually edit, and export the **collision geometry**,
-**visible track mesh**, and **racing line** of **WipEout Pure / Pulse** track
+**visible track mesh**, and **racing line** of **WipEout Pure** track
 files (`.vex`, VEXX format) directly inside Blender — no intermediate file
 formats, no manual offset bookkeeping.
 
